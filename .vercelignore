@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+.git
+/vendor
+/node_modules
+/tests
+.phpunit.result.cache
