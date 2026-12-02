@@ -1,0 +1,9 @@
+:{$PORT:80} {
+    root * /app/public
+    encode zstd gzip
+
+    # Seul le dossier public est exposé ; tout le reste passe par public/index.php.
+    php_server {
+        try_files {path} index.php
+    }
+}
