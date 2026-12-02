@@ -11,8 +11,7 @@ class ForceHttps
 {
     public function handle(Request $request, Closure $next): Response
     {
-        // if (app()->environment('production') && ! $request->isSecure()) {
-        if (config('mcom.require_https') && app()->environment('production') && ! $request->isSecure()) {
+        if (app()->environment('production') && ! $request->isSecure()) {
             return response()->json(['message' => 'HTTPS obligatoire.', 'code' => 'https_required'], 426);
         }
 

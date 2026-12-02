@@ -5,10 +5,6 @@ return [
     'default_country_code' => env('DEFAULT_COUNTRY_CODE', '228'),
     'default_timezone' => env('DEFAULT_SHOP_TIMEZONE', 'Africa/Lome'),
 
-      // Refuser les requêtes non chiffrées en production. À mettre à false UNIQUEMENT derrière une plateforme
-    // qui termine le HTTPS et n'expose que du HTTPS (ex. Vercel).
-    'require_https' => (bool) env('REQUIRE_HTTPS', true),
-    
     // Durée de vie des jetons (minutes).
     'token_ttl_minutes' => [
         'mobile' => (int) env('TOKEN_TTL_MOBILE_MINUTES', 60 * 24 * 30),
