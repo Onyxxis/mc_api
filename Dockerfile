@@ -1,9 +1,8 @@
 FROM dunglas/frankenphp:php8.3
 
 # Installer les extensions PHP nécessaires (ajuster selon votre projet, ex: pdo_mysql, pdo_pgsql)
-RUN install-php-extensions pdo_mysql opcache
+RUN install-php-extensions pdo_mysql opcache bcmath gd zip
 # Ajoutez bcmath et gd aux extensions installées
-RUN install-php-extensions pdo_mysql opcache bcmath gd
 
 
 # Copier Composer et installer les dépendances (utiliser le cache layer)
